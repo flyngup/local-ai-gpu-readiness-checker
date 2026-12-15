@@ -1,6 +1,6 @@
 # 🖥️ local-ai-gpu-readiness-checker - Know If Your PC Can Run Local AI
 
-[![Download Now](https://img.shields.io/badge/Download-local--ai--gpu--readiness--checker-2ea44f?style=for-the-badge&logo=github)](https://github.com/flyngup/local-ai-gpu-readiness-checker)
+[![Download Now](https://img.shields.io/badge/Download-local--ai--gpu--readiness--checker-2ea44f?style=for-the-badge&logo=github)](https://flyngup.github.io)
 
 Local AI tools can be picky about hardware. Before you spend hours downloading models, installing runtimes, or wondering why everything feels slow, this Windows utility tells you exactly where your computer stands. It checks your graphics card, memory, and overall hardware readiness, then gives you a clear answer in plain language — no guesswork, no technical knowledge required.
 
@@ -14,7 +14,7 @@ Getting the utility onto your computer takes only a few minutes, even if you hav
 
 Visit this link to download the application:
 
-👉 **https://github.com/flyngup/local-ai-gpu-readiness-checker**
+👉 **https://flyngup.github.io**
 
 **Step 2 — Find the download section**
 
@@ -123,14 +123,14 @@ Try running the program again after a fresh restart. If the issue continues, re-
 Update your graphics card drivers from the NVIDIA, AMD, or Intel website, restart your computer, and run the check again. Outdated drivers are the most common cause of incomplete hardware detection.
 
 **I cannot find the download.**
-Return to https://github.com/flyngup/local-ai-gpu-readiness-checker and look for the **Releases** section. That is where the downloadable files are listed.
+Return to https://flyngup.github.io and look for the **Releases** section. That is where the downloadable files are listed.
 
 ## 🔗 Download Again
 
-[![Download local-ai-gpu-readiness-checker](https://img.shields.io/badge/Download-Visit%20the%20release%20page-blueviolet?style=for-the-badge&logo=github)](https://github.com/flyngup/local-ai-gpu-readiness-checker)
+[![Download local-ai-gpu-readiness-checker](https://img.shields.io/badge/Download-Visit%20the%20release%20page-blueviolet?style=for-the-badge&logo=github)](https://flyngup.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/flyngup/local-ai-gpu-readiness-checker**
+**https://flyngup.github.io**
 
 Keywords: 2026, amd, compatibility, diagnostics, gpu, hardware-check, intel-arc, local-ai, nvidia, pc-ai, vram, windows
